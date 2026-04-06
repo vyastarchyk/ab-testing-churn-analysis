@@ -1,0 +1,7 @@
+Metric,Value
+Overall churn rate,31.9%
+Control churn rate,37.5%
+Treatment churn rate,26.1%
+Relative reduction,30.4%
+P-value,0.000000
+Statistically significant (p<0.05),Yes
