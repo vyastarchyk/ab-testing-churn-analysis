@@ -1,7 +1,7 @@
 # A/B Testing Simulation: Customer Churn Analysis
 
-**Author:** [Your Name]  
-**Date:** [Current Date]  
+**Author:** Vya Starchyk 
+**Date:** 4.1.2026  
 **Role Target:** Entry-Level Data Analyst (Remote)  
 **Tools:** Python (Pandas, NumPy, SciPy, Matplotlib, Seaborn), Jupyter Notebook, Git
 
@@ -152,12 +152,13 @@ Remote-ready workflow	GitHub structure, documentation, reproducibility
 
     Add time-series analysis for retention curves
 	
-### Contact
 
-LinkedIn: linkedin.com/in/yourusername
-GitHub: github.com/yourusername
+## Contact
 
-Open to remote entry-level Data Analyst opportunities. Please connect on LinkedIn.
+**LinkedIn:** linkedin.com/in/vyastarchyk  
+**GitHub:** github.com/vyastarchyk 
+
+*Open to remote entry-level Data Analyst opportunities. Please connect on LinkedIn.*
 
 ### License
 

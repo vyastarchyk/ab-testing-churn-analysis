@@ -1,7 +1,7 @@
 # A/B Testing Simulation: Customer Churn Analysis
 
-**Author:** [Your Name]  
-**Date:** [Current Date]  
+**Author:** Vya Starchyk  
+**Date:** 4.1.2026  
 **Project Type:** Portfolio – Data Analyst  
 **Tools:** Python (Pandas, NumPy, SciPy, Matplotlib, Seaborn), Jupyter Notebook
 
@@ -11,7 +11,7 @@
 
 This project analyzed whether a **discount offer** (treatment) reduces customer churn compared to no offer (control) in a simulated SaaS company with 2,000 customers.
 
-**Key Finding:** The discount offer reduced churn from 43.8% to 32.7% – a relative reduction of 25.3%. The result is **statistically significant** (p = 0.000001), meaning the effect is real and not due to random chance.
+**Key Finding:** The discount offer reduced churn from 37.5% to 26.1% – a relative reduction of 30.4%. The result is **statistically significant** (p < 0.000001), meaning the effect is real and not due to random chance.
 
 **Recommendation:** ✅ **Implement the discount offer** for at-risk customers (low usage, Basic plan, high support tickets).
 
@@ -19,7 +19,7 @@ This project analyzed whether a **discount offer** (treatment) reduces customer 
 
 ## Business Problem
 
-The company is losing customers at a 38.2% monthly rate. Reducing churn by even 5-10% would increase customer lifetime value (CLV) significantly. The marketing team proposed a discount offer but needed statistical evidence before rollout.
+The company is losing customers at a 31.9% monthly rate. Reducing churn by even 5-10% would increase customer lifetime value (CLV) significantly. The marketing team proposed a discount offer but needed statistical evidence before rollout.
 
 **Hypothesis:** Customers who receive the discount offer will churn at a lower rate than those who receive no offer.
 
@@ -44,19 +44,19 @@ The company is losing customers at a 38.2% monthly rate. Reducing churn by even 
 
 | Group | Sample Size | Churn Rate |
 |-------|-------------|------------|
-| Control (no offer) | 1,000 | 43.8% |
-| Treatment (discount offer) | 1,000 | 32.7% |
+| Control (no offer) | 1,000 | 37.5% |
+| Treatment (discount offer) | 1,000 | 26.1% |
 
-**Absolute difference:** 11.1 percentage points  
-**Relative reduction:** 25.3%
+**Absolute difference:** 11.4 percentage points  
+**Relative reduction:** 30.4%
 
 ### Statistical Testing
 
 | Test | Value |
 |------|-------|
-| Chi-square statistic | 23.46 |
-| P-value | 0.000001 |
-| 95% Confidence Interval | [5.82%, 16.38%] |
+| Chi-square statistic | [29.46] |
+| P-value | 0.000000 |
+| 95% Confidence Interval | [7.36%, 15.46%] |
 
 **Interpretation:** Since p < 0.05, we reject the null hypothesis. The discount offer **causes** a statistically significant reduction in churn.
 
@@ -89,9 +89,9 @@ The company is losing customers at a 38.2% monthly rate. Reducing churn by even 
 
 ### Expected Business Impact:
 
-- **Projected churn reduction:** 25.3%
-- **Estimated additional CLV per saved customer:** $187
-- **Annual impact (if 500 customers saved):** $93,500
+- **Projected churn reduction:** 30.4%
+- **Estimated additional CLV per saved customer:** $[$579]
+- **Annual impact (if 500 customers saved):** $[289,500]
 
 ---
 
@@ -120,6 +120,7 @@ project1-ab-testing/
 ├── churn_heatmap.png # Correlation heatmap
 └── ab_test_summary.csv # Summary metrics export
 
+
 ---
 
 ## How to Reproduce
@@ -133,8 +134,8 @@ project1-ab-testing/
 
 ## Contact
 
-**LinkedIn:** linkedin.com/in/yourusername  
-**GitHub:** github.com/yourusername
+**LinkedIn:** linkedin.com/in/vyastarchyk  
+**GitHub:** github.com/vyastarchyk 
 
 *Open to remote entry-level Data Analyst opportunities. Please connect on LinkedIn.*
 
